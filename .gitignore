@@ -1,5 +1,14 @@
+# IntelliJ and vscode
 .idea
 .vscode/
+
+# MacOS
 .DS_Store
+
+# Keys and text files
 *.key
+*.pem
 *.txt
+
+# Exceptions
+!requirements.txt

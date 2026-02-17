@@ -2,15 +2,23 @@
 
 ## Miembros del grupo
 
-| Nombre           | Código    | Correo                       |
-| ---------------- | --------- | ---------------------------- |
-| Adrian Velasquez | 202222737 | a.velasquezs@uniandes.edu.co |
+| Nombre             | Código    | Correo electrónico           |
+|--------------------|-----------|------------------------------|
+| Adrian Velasquez   | 202222737 | a.velasquezs@uniandes.edu.co |
+| Andres Botero Ruiz | 202223503 | a.boteror@uniandes.edu.co    |
+| Sergio Castaño     | 202310390 | sa.castanoa1@uniandes.edu.co |
+
+## Descripción del laboratorio
 
 
-## Explicación del código
+
+### Algoritmo RSA-2048
 
 
 
-## Intrucciones de uso
+## Uso del código
 
+
+
+## Ejemplo de uso
 
