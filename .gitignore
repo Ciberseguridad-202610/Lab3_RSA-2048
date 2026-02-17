@@ -1,7 +1,4 @@
-# IntelliJ and vscode
-.idea/
+.idea
 .vscode/
-
-# Others
 *.key
 *.txt
