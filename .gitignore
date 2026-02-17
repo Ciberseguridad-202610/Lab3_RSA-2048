@@ -1,0 +1,7 @@
+# IntelliJ and vscode
+.idea/
+.vscode/
+
+# Others
+*.key
+*.txt
