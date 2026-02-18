@@ -1,11 +1,10 @@
-# L3 Ciberseguridad - RSA Key Generation
+# L3 Ciberseguridad - RSA Encryption/Decryption
 # Author: Adrian Velasquez
 
 import sys
 
-from cryptography.hazmat.backends import default_backend
 from cryptography.hazmat.primitives import hashes, serialization
-from cryptography.hazmat.primitives.asymmetric import rsa, padding
+from cryptography.hazmat.primitives.asymmetric import padding
 from cryptography.hazmat.primitives.asymmetric.rsa import RSAPublicKey, RSAPrivateKey
 
 
@@ -57,7 +56,7 @@ def get_key( l: str ) -> RSAPublicKey | RSAPrivateKey:
             pem_data,
             password=None,
         )
-    except ValueError:
+    except ValueError: # if it isnt a private key, try loading it as a public key
         k = serialization.load_pem_public_key(
             pem_data,
         )
@@ -76,7 +75,7 @@ def run() -> None:
             with open(file_path, 'rb') as file:
                 f_bytes = file.read() # read the input file to be encrypted/decrypted, in bytes format
 
-            k = get_key(key_path) # retrieve the RSA key from the PEM file
+            k = get_key( key_path ) # retrieve the RSA key from the PEM file
 
             if mode == 'e':
                 ciphertext = encrypt(f_bytes, k)
